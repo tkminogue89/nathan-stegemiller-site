@@ -62,13 +62,13 @@
   {
     "ref": "9",
     "img": "images/catalog/09.jpg",
-    "section": "Sale",
+    "section": "Gallery",
     "order": 8995,
     "dims": "36\"x24\"",
     "regular": "100",
     "sale": "50",
     "on_sale": true,
-    "status": "Available",
+    "status": "Sold",
     "notes": ""
   },
   {
@@ -446,13 +446,13 @@
   {
     "ref": "50",
     "img": "images/catalog/50.jpg",
-    "section": "Sale",
+    "section": "Gallery",
     "order": 8963,
     "dims": "60\"x20\"",
     "regular": "200",
     "sale": "$175",
     "on_sale": true,
-    "status": "Available",
+    "status": "Sold",
     "notes": ""
   },
   {
@@ -710,13 +710,13 @@
   {
     "ref": "79",
     "img": "images/library/79.jpg",
-    "section": "Sale",
+    "section": "Gallery",
     "order": 8941,
     "dims": "36\"x24\"",
     "regular": "175",
     "sale": "125",
     "on_sale": true,
-    "status": "Available",
+    "status": "Sold",
     "notes": ""
   },
   {
@@ -806,13 +806,13 @@
   {
     "ref": "94",
     "img": "images/library/94.jpg",
-    "section": "Sale",
+    "section": "Gallery",
     "order": 8926,
     "dims": "24\"x30\"",
     "regular": "150",
     "sale": "125",
     "on_sale": true,
-    "status": "Available",
+    "status": "Sold",
     "notes": ""
   },
   {
@@ -974,13 +974,13 @@
   {
     "ref": "108",
     "img": "images/library/108.jpg",
-    "section": "Sale",
+    "section": "Gallery",
     "order": 8912,
     "dims": "24\"",
     "regular": "150",
     "sale": "125",
     "on_sale": true,
-    "status": "Available",
+    "status": "Sold",
     "notes": ""
   },
   {
