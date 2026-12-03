@@ -55,13 +55,14 @@ def optimize(path):
     except Exception:
         pass
     try:
-        from PIL import Image
+        from PIL import Image, ImageOps
         try:
             import pillow_heif  # enables HEIC/HEIF input if installed
             pillow_heif.register_heif_opener()
         except Exception:
             pass
-        im = Image.open(path).convert("RGB")
+        # apply the phone's EXIF rotation before re-saving (re-saving drops the tag)
+        im = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
         im.thumbnail((1600, 1600))
         im.save(path, "JPEG", quality=80)
     except Exception as e:
