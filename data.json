@@ -1110,7 +1110,7 @@
     "order": 8901,
     "dims": "48x24",
     "regular": "300",
-    "sale": "225",
+    "sale": "200",
     "on_sale": true,
     "status": "Available",
     "notes": ""
@@ -1122,7 +1122,7 @@
     "order": 8900,
     "dims": "58x29 (up-cycled)",
     "regular": "300",
-    "sale": "225",
+    "sale": "175",
     "on_sale": true,
     "status": "Available",
     "notes": ""
@@ -1182,7 +1182,7 @@
     "order": 8895,
     "dims": "48x32 (up-cycled)",
     "regular": "250",
-    "sale": "200",
+    "sale": "175",
     "on_sale": true,
     "status": "Available",
     "notes": ""
